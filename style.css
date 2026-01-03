@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    margin: 40px 60px;
+}
+
+#menu-container {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+#tv-container {
+    display: flex;
+    justify-content: space-around;
+    gap: ;
+    background-color: #FEEAE9;
+    border-radius: 20px;
+}
+
+#tv-text {
+    margin: 35px 25px;
+    font-family: "Poppins", sans-serif;
+}
+
+#tv-text h1 {
+    color: #1F1F1F;
+    font-size: 55px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+#tv-text p {
+    font-size: 20px;
+    color: #4E4E4E;
+    padding: 0 60px 10px 0;
+}
+
+#tv-text h2 {
+    color: #FF136F;
+    font-size: 40px;
+}
+
+#tv-text button {
+    background-color: #FF136F;
+    height: 47px;
+    width: 168px;
+    color: #FFFFFF;
+    border-style: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#tv-img {
+    margin-top:40px ;
+}
+
+#tv-img img{
+   height: 300px; 
+   width: 400px;
+}
+
+#categories{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.common-category{
+    display: flex;
+    justify-content: space-around;
+    width: 360px;
+    height: 120px;
+    border-radius: 10px;
+    font-size: 36px;
+    color: #FFFFFF;
+}
+
+.common-category p{
+    margin: auto 6px;
+}
+
+.common-category div{
+    margin: auto 7px;
+}
+
+#Watch{
+    background-color: #FF9C35;
+}
+#Bag{
+    background-color: #FF136F;
+}
+
+
+#Shoes {
+    background-color: #3F07F8;
+}
+
+.heading{
+    font-size: 36px;
+    font-weight: bolder;
+    padding-bottom: 20px;
+}
+
+.shoes-types{
+    display: flex;
+    justify-content: space-between;
+}
+
+.common-shoes{
+    height: 530px;
+    width: 360px;
+    border: 2px solid rgb(88, 85, 85);
+    box-shadow: 6px 6px rgb(184, 183, 183);
+    border-radius: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.shoes-text h3{
+    font-size: 24px;
+    font-weight: bolder;
+    color: #1F1F1F;
+    padding-bottom: 30px;
+}
+
+.shoes-text p{
+    color: #4E4E4E;
+    margin: 0 20px;
+    padding-bottom: 30px;
+    font-size: 18px;
+}
+
+.shoes-text button{
+    background-color: #000000;
+    color: #FFFFFF;
+    width: 165px;
+    height: 50px;
+    padding: 14px 20px;
+    border-style: none;
+    border-radius:6px ;
+    cursor: pointer;
+}
+
+.common-bag {
+    height: 530px;
+    width: 360px;
+    border: 2px solid rgb(88, 85, 85);
+    box-shadow: 6px 6px rgb(184, 183, 183);
+    border-radius: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+.bag{
+    height: 210px;
+    width: 210px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#bag-types{
+    margin-bottom: 120px;
+}
+
+#footer-container{
+    background-color: #FFF2F1;
+    text-align: center;
+    margin-top:50px;
+    padding: 146px ;
+}
+
+#footer-text h1{
+    color: #1F1F1F;
+    font-size: 30px;
+    font-weight: bolder;
+    padding-bottom: 20px;
+
+}
+
+#footer-text p {
+    color: #707070;
+    font-size: 16px;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+
+#form{
+    margin-top: 15px;
+    display: flex;
+}
+
+#form input{
+    padding-left: 20px;
+    font-size: 24px;
+    border-style: none;
+}
+
+#txt[type=text]{
+    height: 72px;
+    width: 100%;
+}
+
+#form button{
+    height: 72px;
+    width: 155px;
+    background-color: #FF589B;
+    border-style: none;
+    border-radius: 0 5px 5px 0;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
